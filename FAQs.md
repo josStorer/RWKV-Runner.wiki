@@ -7,6 +7,7 @@ A1: Delete the cache.json file under the directory, then restart the program to 
 
 ### Q2: Third-party application API calls error.
 A2: Like Q1, delete cache.json, then restart to pull the latest API program, check the download list, and wait until it is complete.
+
 A typical example of calling an API is to open the browser console, paste and execute the following code. You should see the output answer:
 ```javascript
 fetch("http://127.0.0.1:8000/chat/completions", {
@@ -23,10 +24,12 @@ A3: If you want to pull the latest relevant dependencies at the same time, delet
 
 ### Q4: After clicking on install dependencies, several black windows flash by.
 A4: Please check whether all contents in the download list have been downloaded. After the download is complete, click on install dependencies. If it is not downloading, please click on the continue button manually to continue. If the download list is blank, it means that the local files are normal and dependencies can be installed.
+
 If it still doesn't download, you can go to GitHub to download it manually, place this folder (https://github.com/josStorer/RWKV-Runner/tree/master/backend-python) next to the exe, and download get-pip.py from https://cdn.jsdelivr.net/gh/pypa/get-pip/public/get-pip.py, put it into backend-python folder too.
 
 ### Q5: How to use the novel model
 A5: download the novel model here (https://huggingface.co/BlinkDL/rwkv-4-novel/tree/main), then place it into the models directory, refresh the models list, and then use it in the completion page.
+
 Note that the novel model is not suitable for chat, only limited to writing.
 
 ### Q6: Update Python API in an intranet offline environment.
