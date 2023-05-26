@@ -34,9 +34,13 @@ A6: Just like Q4, go to GitHub to download it manually, place this folder (https
 
 ### Q7: A 500 error occurred during startup and `Failed to switch model`.
 A7: One possibility is insufficient VRAM. Before starting, open task manager and check the VRAM usage. If it reaches maximum during the startup process, this error may be caused by insufficient VRAM. Try reducing the number of layers loaded in the configs page.
+
 Another reason could be if the error message contains "not enough memory". You can copy the entire error message to Notepad and then search for it. If found, it means that your memory is insufficient, which generally occurs when int8 quantization enabled. If your computer has a lot of memory, try closing some unused programs before starting. 
+
 If you have low memory, typically 16GB of memory, but your graphics card is either 3060 or 4060, which is adequate in terms of performance but unable to run int8 quantization, you can try increasing virtual memory. If it still fails, you can go to this link (https://huggingface.co/appleatiger/rwkv_cuda_i8/tree/main) to download the quantized model and put it into the models directory, then refresh models list.
+
 Note that this link is fully quantized in int8. You have to run it with filling the loaded layers to the maximum. If your graphics memory can only load some of the layers, you can ask someone else to convert it for you according to the number of your layers and then send it to you.
+
 With 8GB of graphics memory, you can run the complete 7B int8 model with CUDA kernel enabled. After downloading from the address above, use the following configuration. Note that `Enable High Precision For Last Layer` should not be enabled.
 ![image](https://github.com/josStorer/RWKV-Runner/assets/13366013/bc751247-6e82-49a2-a504-a70ef154bb96)
 
